@@ -1,0 +1,27 @@
+INVOICE
+
+Invoice Number: INV-2024-001
+Date: October 25, 2024
+Due Date: November 25, 2024
+
+Bill To:
+John Smith
+123 Main Street
+Anytown, ST 12345
+
+From:
+ABC Company
+456 Business Ave
+Corporate City, ST 67890
+
+Description                 Quantity    Price    Total
+Web Development Services         1      $2,500   $2,500
+Database Setup                   1        $500     $500
+Testing & QA                     1        $300     $300
+
+                                        Subtotal: $3,300
+                                             Tax: $330
+                                           Total: $3,630
+
+Payment Terms: Net 30 days
+Thank you for your business!
